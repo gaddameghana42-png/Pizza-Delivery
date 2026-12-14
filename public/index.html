@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍕 Meghana's Pizza</h1>
+        <p>Fresh Pizza Delivered to Your Door!</p>
+    </header>
+
+    <main>
+        <h2>Our Pizza Menu</h2>
+
+        <div class="menu">
+            <div class="pizza">
+                <h3>Margherita Pizza</h3>
+                <p>₹199</p>
+                <button onclick="orderPizza('Margherita Pizza', 199)">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="pizza">
+                <h3>BBQ Chicken Pizza</h3>
+                <p>₹299</p>
+                <button onclick="orderPizza('BBQ Chicken Pizza', 299)">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="pizza">
+                <h3>Cheese Pizza</h3>
+                <p>₹249</p>
+                <button onclick="orderPizza('Cheese Pizza', 249)">
+                    Order Now
+                </button>
+            </div>
+        </div>
+
+        <h2>Place Your Order</h2>
+
+        <form id="orderForm">
+            <input type="text" id="customer" placeholder="Your Name" required>
+            <input type="text" id="address" placeholder="Delivery Address" required>
+            <input type="hidden" id="pizzaName">
+            <input type="hidden" id="pizzaPrice">
+
+            <p id="selectedPizza">Select a pizza above.</p>
+
+            <button type="submit">Place Order</button>
+        </form>
+
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 Meghana's Pizza Delivery</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
